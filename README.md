@@ -54,10 +54,10 @@ Fora da pesquisa, gosto de entender as coisas por baixo dos panos: de autograd e
 
 | Projeto | Sobre |
 |---|---|
+| [**TIVS: Triagem Inteligente e Visual de Saúde**](https://github.com/h3it-dias/FastCamp_Agent_AI_CEIA/tree/main/projeto_final) | Sistema multiagente de triagem médica com Google ADK: orquestrador coordena agentes de visão computacional (Pixtral), busca semântica (Qdrant) e diagnóstico, com API FastAPI, interface Streamlit e WhatsApp via WAHA + n8n |
 | [**Gradientes e Backpropagation**](https://github.com/h3it-dias/NLP_Group_Gradientes_Backpropagation) | Motor de autograd escalar escrito do zero (inspirado no micrograd), do grafo computacional até Word2Vec treinado com PyTorch |
 | [**Daytona Labs**](https://github.com/h3it-dias/teste-daytona) | Experimentos com o Daytona SDK para sandboxes de agentes de IA: isolamento de rede, controle de egress e ambientes efêmeros |
 | [**Estudos em Agentes de IA**](https://github.com/h3it-dias/estudos-agentes-ia) | Material do Grupo de Estudos de Agentes 2026/2 do CEIA/UFG: apresentações e leituras sobre NLP, LLMs, RAG e agentes |
-| [**Terraform Estudos**](https://github.com/h3it-dias/terraform-estudos) | Exercícios progressivos de Terraform: variáveis tipadas, `count` vs `for_each`, módulos e refatoração com `moved` |
 
 ### 🧭 Interesses
 
